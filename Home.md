@@ -10,5 +10,6 @@
 |**Base de Datos Central**|PostgreSQL (Supabase)|v16.x|Almacenamiento relacional centralizado en la nube para métricas y ventas en tiempo real.|
 |**Base de Datos Local**|SQLite |v3.x|Base de datos ligera en la PC del punto de venta para soporte y cobro en Modo Offline.|
 |**Servidores / Nube**|Supabase Cloud|PaaS / BaaS|Infraestructura en la nube para alojar la BD, autenticación y notificaciones serverless.|
-
+| **Control de Versiones** | Git | v2.x | Control de versiones distribuido para el seguimiento de cambios en el código. |
+| **Alojamiento / Colab.**| GitHub | Cloud Service | Plataforma para alojamiento del repositorio, ramas de trabajo y gestión del equipo. |
 
