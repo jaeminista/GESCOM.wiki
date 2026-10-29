@@ -7,6 +7,8 @@
 |**Backend (BaaS)**| Supabase |Cloud / v2.x| Autenticación, APIs en tiempo real, base de datos en la nube y notificaciones.|
 |**Frontend Framework**|React| v19.x|Librería principal para la creación de componentes reactivos e interfaz de usuario.|
 |**Frontend Tooling**|Vite|v6.x|Empaquetador y entorno de desarrollo rápido para React.|
-
+|**Base de Datos Central**|PostgreSQL (Supabase)|v16.x|Almacenamiento relacional centralizado en la nube para métricas y ventas en tiempo real.|
+|**Base de Datos Local**|SQLite |v3.x|Base de datos ligera en la PC del punto de venta para soporte y cobro en Modo Offline.|
+|**Servidores / Nube**|Supabase Cloud|PaaS / BaaS|Infraestructura en la nube para alojar la BD, autenticación y notificaciones serverless.|
 
 
