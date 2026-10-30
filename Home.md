@@ -27,7 +27,7 @@ En conjunto, el sistema mantiene el orden del inventario y le da al dueño infor
 
 ## Tipo
 
-Este proyecto es de carácter local porque ya existen personas que han desarrollado sistemas similares en la zona, por lo que podemos apoyarnos en sus experiencias e ideas para guiarnos durante el desarrollo de nuestro propio software.
+Este proyecto es de tipo startup porque no está diseñado de manera exclusiva para un negocio en específico, sino como un producto escalable que podrá ser adquirido y utilizado por cualquier tienda de abarrotes que necesite llevar un mejor control de sus inventarios, ventas y métricas.
 
 ## Objetivo
 
@@ -36,6 +36,4 @@ Desarrollar un software de gestión y control para tiendas de abarrotes pequeña
 ## Rubro
 
 Comercio (específicamente comercio al por menor/minorista de abarrotes)
-
-
 
