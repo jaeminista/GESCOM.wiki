@@ -1,32 +1,41 @@
-# Integrantes:
+### **GESCOM**
 
+Integrantes:
 
+Danna Paola Rosales Cortez - 25030886
 
-* Danna Rosales
-* Heidy Torres
-* Jesus Hernandez
-* Andres Fierro
-* Gabriel Leyva
+Heidy Torres Avila - 25030749
 
-# 
+Gabriel Eliezer Leyva Valenzuela - 25030711
 
-# Tecnologías y Herramientas de Desarrollo - GESCOM
+Jesús Alonso Hernández Félix - 25030626
 
-|Categoría|Tecnología / Herramienta|Versión / Tipo|Descripción / Rol en el Proyecto|
-|-|-|-|-|
-|**Lenguaje de Programación**|JavaScript / TypeScript|ES2023+|Desarrollo de la lógica del cliente, manejo de estados y comunicación con Supabase.|
-|**Lenguaje de Programación**|HTML5 / CSS3|W3C Standard|Estructuración y maquetado de las interfaces del sistema.|
-|**Backend (BaaS)**|Supabase|Cloud / v2.x|Autenticación, APIs en tiempo real, base de datos en la nube y notificaciones.|
-|**Frontend Framework**|React|v19.x|Librería principal para la creación de componentes reactivos e interfaz de usuario.|
-|**Frontend Tooling**|Vite|v6.x|Empaquetador y entorno de desarrollo rápido para React.|
-|**Estilos UI**|Tailwind CSS|v4.x|Framework CSS basado en clases de utilidad para diseño adaptativo (responsive).|
-|**Empaquetador PC**|Tauri|v2.x|Empaquetado ligero de la app web a ejecutable de escritorio (.exe) para el Punto de Venta.|
-|**Empaquetador Móvil**|Capacitor|v7.x|Compilación de la app web a aplicación nativa Android (.apk) para el dueño.|
-|**Base de Datos Central**|PostgreSQL (Supabase)|v16.x|Almacenamiento relacional centralizado en la nube para métricas y ventas en tiempo real.|
-|**Base de Datos Local**|SQLite|v3.x|Base de datos ligera en la PC del punto de venta para soporte y cobro en Modo Offline.|
-|**Servidores / Nube**|Supabase Cloud|PaaS / BaaS|Infraestructura en la nube para alojar la BD, autenticación y notificaciones serverless.|
-|**Control de Versiones**|Git|v2.x|Control de versiones distribuido para el seguimiento de cambios en el código.|
-|**Alojamiento / Colab.**|GitHub|Cloud Service|Plataforma para alojamiento del repositorio, ramas de trabajo y gestión del equipo.|
+Jose Andres Fierro Valenzuela - 25030919
+
+Materia: Ingeniería de Software I
+Profesor: Honorio Haro Heredia
+
+## Descripción del proyecto
+
+GESCOM es un software de control administrativo para tiendas de abarrotes pequeñas. Muchas de ellas todavía llevan sus cuentas en libreta, así que el sistema busca que el dueño sepa con exactitud qué entra y qué sale de su negocio. Se compone de dos partes conectadas a la misma base de datos: un punto de venta que funciona en computadora o tablet y una aplicación móvil para el dueño.
+
+Desde el punto de venta se registran las ventas, los productos con sus precios, el stock y los proveedores. Los productos se identifican con su código de barras o se buscan manualmente mediante una barra de búsqueda, lo que agiliza el cobro y evita errores en los precios.
+
+La aplicación móvil mantiene al dueño informado aunque no esté en la tienda. Le envía notificaciones sobre sus proveedores, sobre los productos más vendidos y los que no se venden, y alertas cuando un producto con buena venta está por agotarse. Además, le permite consultar las métricas del negocio, como las ventas semanales y mensuales y las ganancias totales, así como los cortes de caja.
+
+En conjunto, el sistema mantiene el orden del inventario y le da al dueño información clara para decidir qué surtir y cuándo.
+
+## Tipo
+
+Este proyecto es de carácter local porque ya existen personas que han desarrollado sistemas similares en la zona, por lo que podemos apoyarnos en sus experiencias e ideas para guiarnos durante el desarrollo de nuestro propio software.
+
+## Objetivo
+
+Desarrollar un software de gestión y control para tiendas de abarrotes pequeñas que permita registrar la entrada y salida de mercancía mediante código de barras, gestionar precios, monitorear métricas financieras (ventas semanales/mensuales y ganancias totales) y optimizar las ventas a través de la difusión de ofertas para los clientes.
+
+## Rubro
+
+Comercio (específicamente comercio al por menor/minorista de abarrotes)
 
 
 
